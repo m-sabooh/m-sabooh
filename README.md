@@ -1,7 +1,7 @@
 # Hi, I'm Mohammad Saboh Hajismail
 
 **Full-Stack & Backend Software Engineer** · **Applied AI & IoT Systems**  
-Mersin, Türkiye (UTC+3) · [LinkedIn](https://www.linkedin.com/in/msabooh/) · [Email](mailto:m.sabooh@outlook.com)
+Mersin, Türkiye · [LinkedIn](https://www.linkedin.com/in/msabooh/) · [Email](mailto:m.sabooh@outlook.com)
 
 I own end-to-end web, mobile, and IoT software systems in **TypeScript**, **Python**, and **PostgreSQL** — from multi-tenant dashboards and REST APIs to offline-capable device synchronization and GPU computer vision services.
 
@@ -9,8 +9,8 @@ I own end-to-end web, mobile, and IoT software systems in **TypeScript**, **Pyth
 
 ### What I Build
 
-- **Full-Stack & Multi-Tenant Web/Mobile:** Next.js, React, React Native/Expo, and Kotlin apps backed by PostgreSQL, Supabase (Auth & Row-Level Security), Deno Edge Functions, and REST APIs.
-- **Offline-Capable & IoT Systems:** Dual-transport device control (direct local HTTP with MAC verification + versioned remote MQTT), persistent offline queues, Raspberry Pi signage players, and Vitest integration tests.
+- **Full-Stack & Multi-Tenant Web/Mobile:** Next.js, React, React Native/Expo, and Kotlin apps backed by Node.js, PostgreSQL, Supabase (Auth & Row-Level Security), Deno Edge Functions, and REST APIs.
+- **Offline-Capable & IoT Systems:** Dual-transport device control (direct local HTTP + versioned remote MQTT), persistent offline queues, Raspberry Pi signage players, and Vitest integration tests.
 - **Applied AI & Computer Vision:** Python FastAPI GPU inference backends pairing YOLO11-L object detection with ZoeDepth depth estimation, camera calibration, and frame-drop backpressure.
 
 ---
@@ -36,4 +36,4 @@ I own end-to-end web, mobile, and IoT software systems in **TypeScript**, **Pyth
 
 ---
 
-Open to remote **Full-Stack**, **Backend**, and **Applied AI** engineering opportunities across the US, EU, and Gulf.
+Open to remote **Full-Stack**, **Backend**, and **Applied AI** engineering opportunities.
